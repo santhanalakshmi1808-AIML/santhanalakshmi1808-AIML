@@ -26,7 +26,7 @@ Coming soon! I'm currently building beginner-friendly Python and AI/ML projects.
 
 📫 Connect With Me
 
-- LinkedIn: [https://www.linkedin.com/in/santhanalakshmi-babu-78108737a?utm_source=share_via&utm_content=profile&utm_medium=member_android]
+- LinkedIn: [https://www.linkedin.com/in/santhanalakshmi-babu-78108737a]
 - GitHub: [https://github.com/santhanalakshmi1808-AIML]
 
 ---
