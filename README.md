@@ -1,5 +1,3 @@
-https://github.com/santhanalakshmi1808-AIML
-
 Hi, I'm a Python & AI/ML Enthusiast! 👋
 
 🎓 Student | Aspiring AI/ML Developer
